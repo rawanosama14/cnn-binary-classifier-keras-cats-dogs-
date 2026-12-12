@@ -1,10 +1,10 @@
 # CNN Binary Classification Model (Keras & TensorFlow)
 
-This repository contains a Convolutional Neural Network (CNN) architecture designed for binary image classification tasks, built using **TensorFlow** and **Keras**[cite: 18].
+This repository contains a Convolutional Neural Network (CNN) architecture designed for binary image classification tasks, built using **TensorFlow** and **Keras**.
 
 ## 🧠 Model Architecture
 
-The model is a sequential neural network structured with the following layers[cite: 18]:
+The model is a sequential neural network structured with the following layers:
 1. **Input Layer**: Accepts image tensors of shape `(50, 50, 1)` (Grayscale images).
 2. **Convolutional Block 1**: 
    - `Conv2D`: 32 filters, `(3, 3)` kernel, ReLU activation.
@@ -25,10 +25,10 @@ The model is a sequential neural network structured with the following layers[ci
 
 ## ⚙️ Training Configuration
 
-- **Loss Function**: `sparse_categorical_crossentropy`[cite: 18]
-- **Optimizer**: `Adam` (Learning Rate: `0.001`)[cite: 18]
-- **Metrics**: `accuracy`[cite: 18]
-- **Framework Version**: TensorFlow / Keras 3.6.0[cite: 18]
+- **Loss Function**: `sparse_categorical_crossentropy`
+- **Optimizer**: `Adam` (Learning Rate: `0.001`)
+- **Metrics**: `accuracy`
+- **Framework Version**: TensorFlow / Keras 3.6.0
 
 ---
 
